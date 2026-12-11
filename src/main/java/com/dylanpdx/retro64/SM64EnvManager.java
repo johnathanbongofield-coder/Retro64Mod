@@ -42,7 +42,7 @@ public class SM64EnvManager {
         updateSurfs(surfs,null);
     }
 
-    final static String ROM_HASH="9bef1128717f958171a4afac3ed78ee2bb4e86ce";
+    final static String ROM_HASH="B142B5CD06A9B778DCF524912071389D75924876";
 
     /**
      * Update volume
