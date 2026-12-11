@@ -45,7 +45,7 @@ public class SM64EnvManager {
     final static String ROM_HASH="B142B5CD06A9B778DCF524912071389D75924876";
 
     /**
-     * Update volume
+     * Update volumee
      */
     public static void updateVol(){
         var vol = Minecraft.getInstance().options.getSoundSourceVolume(SoundSource.MASTER) * Minecraft.getInstance().options.getSoundSourceVolume(SoundSource.PLAYERS);
